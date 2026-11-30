@@ -1,5 +1,5 @@
 # Umut Osmanoglu
-## Welcome to my GitHub Profile! 😄
+## Welcome to my GitHub Profile!
  
 Hi, I'm Umut Osmanoglu, a **Gameplay Programmer** passionate about video games.
 I graduated from ISART Digital Paris with Pr a Master's in Gameogramming, specialized in AI & Machine Learning, and I'm now **open to new opportunities**.
